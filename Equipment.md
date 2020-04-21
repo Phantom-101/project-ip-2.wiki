@@ -31,6 +31,7 @@ This category includes things like weapons, buffs, boosters, etc.
 * duration stats[] (stats that alter the duration)
 
 This layout is extremely flexible and can be used for a vast variety of things. The following are examples.
+
 Turret:
 * effects[]: ["Damage Pool", "Capacitor"]
 * modifier types[]: [ImmediateAdditive, ImmediateAdditive]
