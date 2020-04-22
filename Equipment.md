@@ -23,10 +23,10 @@ This category includes things like weapons, buffs, boosters, etc.
 * values[] (values of the modifiers)
 * value stats[] (stats that affect the values)
 * grant to target[?] (which modifiers to grant to the target?)
-* requirements[] (requirements for stats) __not implemented yet__
-* requirement stats[] (stats that alter the requirements) __not implemented yet__
-* min values[] (min threshold for requirements) __not implemented yet__
-* max values[] (max threshold for requirements) __not implemented yet__
+* requirements[] (requirements for stats)
+* requirement stats[] (stats that alter the requirements)
+* min values[] (min threshold for requirements)
+* max values[] (max threshold for requirements)
 * duration (duration of modifiers granted)
 * duration stats[] (stats that alter the duration)
 
