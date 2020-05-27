@@ -1,21 +1,14 @@
-W: press once to increase z-axis speed (25%)
+Tap the weapon Icons to fire weapons
 
-S: press once to decrease z-axis speed (25%)
+Drag the Engine slider right to accelerate and vis versa
 
-A: hold to turn left
+Hold the left-turn arrow to turn left
 
-D: hold to turn right
+Hold the right-turn arrow turn right
 
-Q: hold to pitch upwards
+tap the Lock camera button to toggle camera locked to ship and locked to target
 
-E: hold to pitch downwards
+tap  the Dock/undocking Icons to dock, the arrow will change direction accordingly 
 
-Z: hold to roll left
-
-C: hold to roll right
-
-Click on a ship to select it. Alternatively, if the ship is too small on screen to be tapped, use the panel on the right side of the screen to select an object.
-
-The three bars on the bottom show your hit-points. Light grey is hull, dark grey is armor, blue is shield.
-
-Additionally, you can activate any equipment by tapping on its respective icon.
+Click on a ship to select it. Alternatively
+The hull Icons on the right are your health, each blue segment is a shield that will regenerate, the center is a hull sprite that fades from green to red while you take damage
