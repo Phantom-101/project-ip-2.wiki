@@ -1,4 +1,4 @@
-Welcome to the ~~manpages~~ wiki!
+Welcome to the ~~man pages~~ wiki!
 
 Here you will find pages regarding how things work.
 
